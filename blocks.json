@@ -1,0 +1,115 @@
+{
+ "emkayBlocks": 1,
+ "title": "Did you mean …?",
+ "author": "emkay-voice",
+ "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try.",
+ "langs": [
+  "en-US",
+  "da-DK",
+  "de-DE",
+  "nl-NL",
+  "fr-FR",
+  "es-ES",
+  "it-IT",
+  "pt-BR",
+  "pt-PT",
+  "ca-ES",
+  "gl-ES",
+  "eu-ES"
+ ],
+ "myBlocks": [],
+ "skillId": "ovos-skill-did-you-mean-example.emkay-voice",
+ "workspace": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "emkay_when_not_understood",
+     "id": "g-Gm6B:Qlv2I?+);o~;b",
+     "x": 30,
+     "y": 30,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "id": "JTBc@pQGF`.ZiAYl@|-u",
+        "data": "{\"da-DK\": \"klokken\", \"en-US\": \"clock\", \"de-DE\": \"uhr\", \"nl-NL\": \"klok\", \"fr-FR\": \"horloge\", \"es-ES\": \"reloj\", \"it-IT\": \"orologio\", \"pt-BR\": \"relógio\", \"pt-PT\": \"relógio\", \"ca-ES\": \"rellotge\", \"gl-ES\": \"reloxo\", \"eu-ES\": \"erlojua\"}",
+        "fields": {
+         "TEXT": "hello"
+        },
+        "next": {
+         "block": {
+          "type": "emkay_sentence",
+          "id": "1Ve^:/waKuo0UZz[[1x,",
+          "data": "{\"da-DK\": \"tid\", \"en-US\": \"time\", \"de-DE\": \"zeit\", \"nl-NL\": \"tijd\", \"fr-FR\": \"heure\", \"es-ES\": \"hora\", \"it-IT\": \"ora\", \"pt-BR\": \"hora\", \"pt-PT\": \"horas\", \"ca-ES\": \"hora\", \"gl-ES\": \"hora\", \"eu-ES\": \"ordua\"}",
+          "fields": {
+           "TEXT": "hello"
+          }
+         }
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "emkay_say",
+        "id": "1S/b`?j=SX,h{74s-kS8",
+        "data": "{\"da-DK\": \"Mente du: hvad er klokken?\", \"en-US\": \"Did you mean: what time is it?\", \"de-DE\": \"Meintest du: wie spät ist es?\", \"nl-NL\": \"Bedoelde je: hoe laat is het?\", \"fr-FR\": \"Vouliez-vous dire : quelle heure est-il ?\", \"es-ES\": \"¿Querías decir: qué hora es?\", \"it-IT\": \"Intendevi: che ore sono?\", \"pt-BR\": \"Você quis dizer: que horas são?\", \"pt-PT\": \"Queria dizer: que horas são?\", \"ca-ES\": \"Volies dir: quina hora és?\", \"gl-ES\": \"Querías dicir: que hora é?\", \"eu-ES\": \"Hau esan nahi zenuen: zer ordu da?\"}",
+        "fields": {
+         "TEXT": "Did you mean: what time is it?"
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "emkay_when_not_understood",
+     "id": "!qZy+c;`FC}T5.UXu$ui",
+     "x": 30,
+     "y": 220,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "id": "dap[)!.eX_Wm~b}yei$6",
+        "data": "{\"da-DK\": \"vejr\", \"en-US\": \"weather\", \"de-DE\": \"wetter\", \"nl-NL\": \"weer\", \"fr-FR\": \"météo\", \"es-ES\": \"tiempo\", \"it-IT\": \"tempo\", \"pt-BR\": \"tempo\", \"pt-PT\": \"tempo\", \"ca-ES\": \"temps\", \"gl-ES\": \"tempo\", \"eu-ES\": \"eguraldia\"}",
+        "fields": {
+         "TEXT": "hello"
+        },
+        "next": {
+         "block": {
+          "type": "emkay_sentence",
+          "id": "t4%dHAkv1x+h,uNH(qg`",
+          "data": "{\"da-DK\": \"regn\", \"en-US\": \"rain\", \"de-DE\": \"regen\", \"nl-NL\": \"regen\", \"fr-FR\": \"pluie\", \"es-ES\": \"lluvia\", \"it-IT\": \"pioggia\", \"pt-BR\": \"chuva\", \"pt-PT\": \"chuva\", \"ca-ES\": \"pluja\", \"gl-ES\": \"choiva\", \"eu-ES\": \"euria\"}",
+          "fields": {
+           "TEXT": "hello"
+          },
+          "next": {
+           "block": {
+            "type": "emkay_sentence",
+            "id": "XyY(7WGl.5TGEElD-CtY",
+            "data": "{\"da-DK\": \"paraply\", \"en-US\": \"umbrella\", \"de-DE\": \"regenschirm\", \"nl-NL\": \"paraplu\", \"fr-FR\": \"parapluie\", \"es-ES\": \"paraguas\", \"it-IT\": \"ombrello\", \"pt-BR\": \"guarda-chuva\", \"pt-PT\": \"guarda-chuva\", \"ca-ES\": \"paraigua\", \"gl-ES\": \"paraugas\", \"eu-ES\": \"aterkia\"}",
+            "fields": {
+             "TEXT": "hello"
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "emkay_say",
+        "id": "i)uyK-`]G7Tz2:v1Y+,5",
+        "data": "{\"da-DK\": \"Mente du: hvordan er vejret?\", \"en-US\": \"Did you mean: what's the weather like?\", \"de-DE\": \"Meintest du: wie ist das Wetter?\", \"nl-NL\": \"Bedoelde je: wat voor weer is het?\", \"fr-FR\": \"Vouliez-vous dire : quel temps fait-il ?\", \"es-ES\": \"¿Querías decir: qué tiempo hace?\", \"it-IT\": \"Intendevi: che tempo fa?\", \"pt-BR\": \"Você quis dizer: como está o tempo?\", \"pt-PT\": \"Queria dizer: como está o tempo?\", \"ca-ES\": \"Volies dir: quin temps fa?\", \"gl-ES\": \"Querías dicir: que tempo fai?\", \"eu-ES\": \"Hau esan nahi zenuen: zer eguraldi dago?\"}",
+        "fields": {
+         "TEXT": "Did you mean: what's the weather like?"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

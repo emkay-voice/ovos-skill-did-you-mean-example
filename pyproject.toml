@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-did-you-mean-example"
+version = "0.1.0"
+description = "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "emkay", "emkay-blocks"]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+# how OpenVoiceOS finds the skill: "<skill id>" = "<package>:<class>"
+[project.entry-points."opm.skill"]
+"ovos-skill-did-you-mean-example.emkay-voice" = "ovos_skill_did_you_mean_example:DidYouMeanSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_did_you_mean_example"]
+
+[tool.setuptools.package-data]
+ovos_skill_did_you_mean_example = ["locale/**/*"]
