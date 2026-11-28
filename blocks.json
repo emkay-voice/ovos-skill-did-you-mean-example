@@ -25,14 +25,14 @@
    "blocks": [
     {
      "type": "emkay_when_not_understood",
-     "id": "g-Gm6B:Qlv2I?+);o~;b",
+     "id": "Ku(bkCQEy})VMQ6Jg1$D",
      "x": 30,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "JTBc@pQGF`.ZiAYl@|-u",
+        "id": "gF;F44El1k{]IUlPK-){",
         "data": "{\"da-DK\": \"klokken\", \"en-US\": \"clock\", \"de-DE\": \"uhr\", \"nl-NL\": \"klok\", \"fr-FR\": \"horloge\", \"es-ES\": \"reloj\", \"it-IT\": \"orologio\", \"pt-BR\": \"relógio\", \"pt-PT\": \"relógio\", \"ca-ES\": \"rellotge\", \"gl-ES\": \"reloxo\", \"eu-ES\": \"erlojua\"}",
         "fields": {
          "TEXT": "hello"
@@ -40,7 +40,7 @@
         "next": {
          "block": {
           "type": "emkay_sentence",
-          "id": "1Ve^:/waKuo0UZz[[1x,",
+          "id": "fB[g1a{NIj?b/*.WGRHC",
           "data": "{\"da-DK\": \"tid\", \"en-US\": \"time\", \"de-DE\": \"zeit\", \"nl-NL\": \"tijd\", \"fr-FR\": \"heure\", \"es-ES\": \"hora\", \"it-IT\": \"ora\", \"pt-BR\": \"hora\", \"pt-PT\": \"horas\", \"ca-ES\": \"hora\", \"gl-ES\": \"hora\", \"eu-ES\": \"ordua\"}",
           "fields": {
            "TEXT": "hello"
@@ -52,7 +52,7 @@
       "DO": {
        "block": {
         "type": "emkay_say",
-        "id": "1S/b`?j=SX,h{74s-kS8",
+        "id": "nl9%iwOh,sj,l$z3J?vt",
         "data": "{\"da-DK\": \"Mente du: hvad er klokken?\", \"en-US\": \"Did you mean: what time is it?\", \"de-DE\": \"Meintest du: wie spät ist es?\", \"nl-NL\": \"Bedoelde je: hoe laat is het?\", \"fr-FR\": \"Vouliez-vous dire : quelle heure est-il ?\", \"es-ES\": \"¿Querías decir: qué hora es?\", \"it-IT\": \"Intendevi: che ore sono?\", \"pt-BR\": \"Você quis dizer: que horas são?\", \"pt-PT\": \"Queria dizer: que horas são?\", \"ca-ES\": \"Volies dir: quina hora és?\", \"gl-ES\": \"Querías dicir: que hora é?\", \"eu-ES\": \"Hau esan nahi zenuen: zer ordu da?\"}",
         "fields": {
          "TEXT": "Did you mean: what time is it?"
@@ -63,14 +63,14 @@
     },
     {
      "type": "emkay_when_not_understood",
-     "id": "!qZy+c;`FC}T5.UXu$ui",
+     "id": "n%cXd.ubLQp.BqID~,|L",
      "x": 30,
      "y": 220,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "dap[)!.eX_Wm~b}yei$6",
+        "id": "y5(S%*94n.e[SvYU]+E(",
         "data": "{\"da-DK\": \"vejr\", \"en-US\": \"weather\", \"de-DE\": \"wetter\", \"nl-NL\": \"weer\", \"fr-FR\": \"météo\", \"es-ES\": \"tiempo\", \"it-IT\": \"tempo\", \"pt-BR\": \"tempo\", \"pt-PT\": \"tempo\", \"ca-ES\": \"temps\", \"gl-ES\": \"tempo\", \"eu-ES\": \"eguraldia\"}",
         "fields": {
          "TEXT": "hello"
@@ -78,7 +78,7 @@
         "next": {
          "block": {
           "type": "emkay_sentence",
-          "id": "t4%dHAkv1x+h,uNH(qg`",
+          "id": "ESbAM-n~7NrZzMbzfu/z",
           "data": "{\"da-DK\": \"regn\", \"en-US\": \"rain\", \"de-DE\": \"regen\", \"nl-NL\": \"regen\", \"fr-FR\": \"pluie\", \"es-ES\": \"lluvia\", \"it-IT\": \"pioggia\", \"pt-BR\": \"chuva\", \"pt-PT\": \"chuva\", \"ca-ES\": \"pluja\", \"gl-ES\": \"choiva\", \"eu-ES\": \"euria\"}",
           "fields": {
            "TEXT": "hello"
@@ -86,7 +86,7 @@
           "next": {
            "block": {
             "type": "emkay_sentence",
-            "id": "XyY(7WGl.5TGEElD-CtY",
+            "id": "RK()7qWr0,Q5Acby)+PN",
             "data": "{\"da-DK\": \"paraply\", \"en-US\": \"umbrella\", \"de-DE\": \"regenschirm\", \"nl-NL\": \"paraplu\", \"fr-FR\": \"parapluie\", \"es-ES\": \"paraguas\", \"it-IT\": \"ombrello\", \"pt-BR\": \"guarda-chuva\", \"pt-PT\": \"guarda-chuva\", \"ca-ES\": \"paraigua\", \"gl-ES\": \"paraugas\", \"eu-ES\": \"aterkia\"}",
             "fields": {
              "TEXT": "hello"
@@ -100,7 +100,7 @@
       "DO": {
        "block": {
         "type": "emkay_say",
-        "id": "i)uyK-`]G7Tz2:v1Y+,5",
+        "id": "GKT}zgo}o*Fv;OtYh{.+",
         "data": "{\"da-DK\": \"Mente du: hvordan er vejret?\", \"en-US\": \"Did you mean: what's the weather like?\", \"de-DE\": \"Meintest du: wie ist das Wetter?\", \"nl-NL\": \"Bedoelde je: wat voor weer is het?\", \"fr-FR\": \"Vouliez-vous dire : quel temps fait-il ?\", \"es-ES\": \"¿Querías decir: qué tiempo hace?\", \"it-IT\": \"Intendevi: che tempo fa?\", \"pt-BR\": \"Você quis dizer: como está o tempo?\", \"pt-PT\": \"Queria dizer: como está o tempo?\", \"ca-ES\": \"Volies dir: quin temps fa?\", \"gl-ES\": \"Querías dicir: que tempo fai?\", \"eu-ES\": \"Hau esan nahi zenuen: zer eguraldi dago?\"}",
         "fields": {
          "TEXT": "Did you mean: what's the weather like?"
