@@ -8,7 +8,7 @@ from ovos_workshop.skills.fallback import FallbackSkill
 class DidYouMeanSkill(FallbackSkill):
     def can_answer(self, message):
         """Asked before the fallbacks run: is this sentence one for us?"""
-        return any(self._said(message, words) for words in ["nobody_understood_1", "nobody_understood_2"])
+        return getattr(self, "_answers_anything", False) or any(self._said(message, words) for words in ["nobody_understood_1", "nobody_understood_2"])
 
     def _said(self, message, words):
         """Was one of the words (a .voc file) in what was said? None: anything."""
