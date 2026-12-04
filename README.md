@@ -1,4 +1,4 @@
-# Did you mean …?
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Did you mean …?
 
 When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try.
 
@@ -18,3 +18,7 @@ Install: `pip install git+https://github.com/emkay-voice/ovos-skill-did-you-mean
 One of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=did_you_mean), or start your own from it in
 Emkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI
 ([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/did_you_mean.json)): change it there.
+
+## License
+
+Apache-2.0
