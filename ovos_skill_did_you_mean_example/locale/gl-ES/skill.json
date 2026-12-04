@@ -2,5 +2,5 @@
   "name": "Did you mean …?",
   "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try.",
   "examples": [],
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-did-you-mean-example/main/icon.png"
+  "icon": "icon.svg"
 }
