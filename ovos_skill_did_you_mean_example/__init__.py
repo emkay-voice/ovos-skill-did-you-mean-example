@@ -5,6 +5,17 @@ from ovos_workshop.decorators import fallback_handler
 from ovos_workshop.skills.fallback import FallbackSkill
 
 
+def _face_expression(skill, name, seconds):
+    """An expression on Emkay's face for a moment – happy, laughing, a wink … (ovos.face.expression). Inside *Emkay does these expressions* it is one of the steps."""
+    from ovos_bus_client.message import Message
+    step = {"name": name, "seconds": max(0.3, min(30.0, float(seconds or 2)))}
+    building = getattr(skill, "_face_steps_building", None)
+    if building is not None:
+        building.append(step)
+    else:
+        skill.bus.emit(Message("ovos.face.expression", step))
+
+
 class DidYouMeanSkill(FallbackSkill):
     def can_answer(self, message):
         """Asked before the fallbacks run: is this sentence one for us?"""
@@ -23,6 +34,7 @@ class DidYouMeanSkill(FallbackSkill):
         """Nobody understood: True when it was ours, False lets the next fallback try."""
         if not self._said(message, "nobody_understood_1"):
             return False
+        _face_expression(self, "pondering", 2)
         self.speak_dialog("say_1")
         return True
 
@@ -31,5 +43,6 @@ class DidYouMeanSkill(FallbackSkill):
         """Nobody understood: True when it was ours, False lets the next fallback try."""
         if not self._said(message, "nobody_understood_2"):
             return False
+        _face_expression(self, "pondering", 2)
         self.speak_dialog("say_2")
         return True
