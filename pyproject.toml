@@ -26,4 +26,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-did-you-mean-ex
 packages = ["ovos_skill_did_you_mean_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_did_you_mean_example = ["locale/**/*"]
+ovos_skill_did_you_mean_example = ["locale/**/*", "media/*", "faces/*", "*.json"]
